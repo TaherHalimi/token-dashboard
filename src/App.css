@@ -1,0 +1,10 @@
+main { max-width: 640px; margin: 3rem auto; padding: 0 1rem; text-align: left; font-family: system-ui, sans-serif; }
+section { border: 1px solid #8884; border-radius: 12px; padding: 1rem 1.25rem; margin: 1rem 0; }
+input { width: 100%; box-sizing: border-box; padding: 0.6rem; border-radius: 8px; border: 1px solid #8886; font-family: monospace; }
+button { padding: 0.5rem 1rem; border-radius: 8px; border: 1px solid #8886; cursor: pointer; }
+button:disabled { opacity: 0.5; cursor: default; }
+.row { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.big { font-size: 1.6rem; font-weight: 600; margin: 0.5rem 0; }
+.mono { font-family: monospace; word-break: break-all; }
+.muted { opacity: 0.7; }
+.warn { color: #c0392b; }
